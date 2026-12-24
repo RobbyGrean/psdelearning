@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OBEC TRAINING NOTES</title>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#12695f;--ink:#163c39;--mint:#e3f1ed;--paper:#fbfaf5;--line:#d9d2bd;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Sarabun,"Noto Sans Thai",Tahoma,sans-serif;border-top:14px solid var(--teal)}
+a{color:var(--teal)}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap;padding-block:10px}
+header b{color:var(--teal);font-size:1.1rem;margin-right:auto}
+nav a{text-decoration:none;color:var(--ink);padding:5px 10px;border-radius:6px;display:inline-block}
+nav a:hover{background:var(--mint)}
+input{font:inherit;padding:5px 12px;border:1px solid var(--line);border-radius:8px;width:230px;max-width:100%}
+.hero{background:var(--mint);padding:38px 0}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);margin:0;line-height:1.35}
+button{font:600 .95rem Sarabun,Tahoma,sans-serif;padding:8px 15px;border-radius:8px;border:1px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer;margin:4px 4px 4px 0}
+button.p{background:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:20px}
+.grid a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;color:var(--ink)}
+.grid strong{display:block;font-size:1.15rem}
+.note{border-left:4px solid #b7791f;background:#fff6df;padding:10px 16px;margin:24px 0}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}
+aside{position:sticky;top:76px;max-height:calc(100vh - 90px);overflow:auto;font-size:.9rem;margin-top:24px}
+aside a{display:block;text-decoration:none;padding:3px 0}
+aside a.d{font-weight:700;margin-top:10px}
+article{margin:24px 0 48px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 26px 20px}
+h2{background:var(--mint);padding:6px 14px;border-radius:8px;font-size:1.2rem}
+h3{color:var(--teal);font-size:1.08rem;margin-bottom:4px}
+blockquote{margin:12px 0;padding:4px 14px;border-left:4px solid var(--teal);background:#f3f8f6}
+article h1{font-size:1.45rem;margin-top:12px}
+hr{border:0;border-top:1px solid var(--line)}
+mark{background:#ffe27a}
+[hidden]{display:none!important}
+@media(max-width:780px){.layout{display:block}aside{position:static;max-height:220px}header{position:static}article{padding:6px 16px}}
+@page{size:A4;margin:16mm}
+@media print{header,.hero,aside,#status{display:none!important}body{border:0;background:#fff;font-size:11.5pt}.layout{display:block}.w{padding:0}article{border:0;padding:0;margin:0;break-after:page}article:last-child{break-after:auto}h2,h3{break-after:avoid}li{break-inside:avoid}body[data-print="1"] article:not(#day1),body[data-print="2"] article:not(#day2),body[data-print="3"] article:not(#day3){display:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>OBEC TRAINING NOTES</b>
+<nav><a href="#day1">วันที่ 1</a><a href="#day2">วันที่ 2</a><a href="#day3">วันที่ 3</a><a href="#downloads">ดาวน์โหลด PDF</a></nav>
+<input id="q" type="search" placeholder="ค้นหาคำหรือวลี" aria-label="ค้นหา"></div></header>
+
+<section class="hero"><div class="w">
+<h1>บันทึกสรุปการอบรม 3 วัน</h1>
+<p>21–23 ธันวาคม 2569 · สรุปประเด็นและข้อควรตรวจสอบเพื่อการตามงาน</p>
+<div id="downloads"><button class="p" data-pdf="all">บันทึก PDF รวม 3 วัน</button><button data-pdf="1">PDF วันที่ 1</button><button data-pdf="2">PDF วันที่ 2</button><button data-pdf="3">PDF วันที่ 3</button></div>
+<div class="grid">
+<a href="#day1"><strong>31 ธ.ค. 69</strong>สร้าง PO และเร่งก่อหนี้ผูกพันไตรมาส 1</a>
+<a href="#day1"><strong>31 มี.ค. 70</strong>งบใหม่ก่อหนี้ผูกพันภายในไตรมาส 2</a>
+<a href="#day1"><strong>5,725 ล้านบาท</strong>เงินกันเหลื่อมปี ยังไม่เบิก 4,368 ล้านบาท</a>
+<a href="#day3"><strong>Solar Cell</strong>ห้ามขายไฟฟ้าส่วนเกินคืน</a>
+</div></div></section>
+
+<div class="w">
+<p class="note">เอกสารนี้สรุปจากบันทึกของผู้เข้าร่วมอบรม ไม่ใช่เอกสารทางการ โปรดตรวจสอบหนังสือ กฎหมาย และระเบียบต้นฉบับก่อนนำไปปฏิบัติ</p>
+<p id="status" role="status"></p>
+<div class="layout"><aside id="toc" aria-label="สารบัญ"></aside><main id="main"></main></div>
+</div>
+
+<script type="text/markdown" id="s1">
+# วันที่ 1: 21 ธันวาคม 2569
+**หัวข้อหลัก:** การเร่งรัดงบประมาณและแนวทางจัดซื้อจัดจ้าง
+## ภาคเช้า
+### เร่งก่อหนี้ผูกพันและเบิกจ่าย
+- เร่งก่อหนี้ผูกพันไตรมาส 1 ให้ได้ร้อยละ 50 (31 ธันวาคม 2569) มิฉะนั้นรายการอาจถูกโอนกลับคืนเป็น พ.ร.บ. งบประมาณ แม้แต่งบกลางปีก็มีการถูกดึงคืน
+- สำนักงานเขตพื้นที่ต้องเร่งทำ PO ในระบบ GFMIS ให้เสร็จภายใน 31 ธันวาคม 2569 โดยเฉพาะโครงการที่ซับซ้อน เมื่อทำ e-GP แล้วให้รีบลง PO ในระบบ NEW GFMIS จึงจะไม่ถูกดึงคืน
+- สพฐ. กันเงินไว้เบิกเหลื่อมปี 5,725 ล้านบาท ยังไม่ได้เบิกจ่าย 4,368 ล้านบาท
+- รายการที่ยังไม่ก่อหนี้ผูกพันจะไม่ได้รับอนุมัติขยายเวลาอีก 6 เดือน ส่วนรายการที่ผูกพันแล้ว กรมบัญชีกลางยังไม่แจ้งว่าจะให้ขยายหรือไม่ จึงควรเร่งให้แล้วเสร็จ
+### มาตรการเร่งรัด (หนังสือ สพฐ. 12 ตุลาคม 2569)
+- กรมบัญชีกลาง: งบปี 2569 ให้เร่งให้เสร็จสิ้นตามสัญญา ส่วนงบใหม่ให้ผูกพันให้เสร็จในไตรมาส 2 (31 มีนาคม 2570) มิฉะนั้นจะไม่ได้รับอนุมัติขยายอีก 7 เดือน
+- หนังสือ สพฐ.: ให้เร่งดำเนินการถึง 31 ธันวาคม 2569 อย่างน้อยต้องได้คู่สัญญา
+- ไตรมาส 3 ให้เบิกจ่ายค่าฝึกอบรมให้แล้วเสร็จ
+- งบปีเดียวที่จัดซื้อจัดจ้างไม่ซับซ้อน ต้องให้ทัน 31 ธันวาคม 2569
+### การรายงานและระบบงบประมาณ
+- สพฐ. นำข้อมูลที่เขตรายงาน (การลงทุน การเบิกจ่าย แผนการใช้จ่าย แผนปฏิบัติการ ฯลฯ) รายงานสำนักงบประมาณผ่านระบบ BB evacube เพื่อจัดทำแผน รายงานสถานะการเงิน และติดตามความคืบหน้าของส่วนราชการ
+- สพฐ. เขียนระบบงบประมาณเพื่อเก็บข้อมูลแทน G-form ใช้บริหารจัดการ เร่งรัดการเบิกจ่าย และบูรณาการข้อมูล real-time
+- เขตต้องบันทึกข้อมูลเบิกจ่าย โดยระบบแสดงรายการที่ได้รับจัดสรร ให้ยึดการกรอกในระบบนี้เป็นหลักแล้วนำ GFMIS มาเทียบ
+- สพฐ. ดำเนินการส่วนของโรงเรียนคุณภาพเอง
+### รายงานผลตาม ว22341 ลว. 15 ธ.ค. (BFI MIS)
+- รายการที่เบิกจ่ายแล้วหรือบริหารสัญญาเสร็จสิ้น ติ๊กผ่านไปขั้นตอนสุดท้ายได้เลย
+- รายการที่ยังไม่เสร็จ (เช่น ระบบคอมพิวเตอร์ที่เพิ่งเริ่ม) ให้ใส่ปัญหาอุปสรรคให้ชัดและครบ เพื่อให้ได้รับอนุมัติขยายเวลา
+- อัปเดตในระบบเป็นประจำเมื่อมีความคืบหน้า
+## ภาคบ่าย
+### ประเภทงานและคุณสมบัติผู้ประกอบการ
+- ว 420: วิเคราะห์ว่าเป็นงานก่อสร้างหรือซื้อ/จ้าง ให้ดูวัตถุประสงค์เป็นสำคัญ
+- ว 214: การกำหนดคุณสมบัติผู้ประกอบการ
+- เมื่อเจอประเด็นปัญหา ตรวจประกาศจัดซื้อจัดจ้างและ TOR ให้ละเอียดว่าการวางหลักเกณฑ์คุณสมบัติมีโอกาสขัดหรือไม่
+- **ถาม:** TOR กำหนดสาระเพิ่มเติมจาก ว 214 ได้หรือไม่ **ตอบ:** ได้เท่าที่จำเป็นเหมาะสม ไม่ขัดมาตรา 8 และ 9
+### กิจการร่วมค้า (ว 581)
+- ดูว่ากำหนดผู้ค้าหลักและผู้ค้ารองหรือไม่ ถ้าไม่กำหนดต้องมีผลงานทั้งคู่
+- ถ้ากำหนดผู้ค้าหลัก ให้ใช้ผลงานของผู้ค้าหลัก โดยพิจารณาตามสัดส่วนหน้าที่ของผู้ค้าหลักที่มากที่สุด
+### TOR ประกาศ และผลงาน
+- สิ่งที่กำหนดให้ยื่นใน TOR ต้องปรากฏในประกาศ/เอกสารประกวดราคาด้วย
+- การให้แนบสัญญาเพิ่มเติมกับผลงานเพื่อการตรวจสอบทำได้ ขึ้นกับการเขียน "และ/หรือ" หากไม่ได้กำหนดให้แนบสัญญาก็ไม่ผิด
+- กำหนดผลงานที่สูงกว่าในขอบข่ายงานเดียวกันได้ เช่น งานซ่อม แต่กำหนดหรือยื่นผลงานก่อสร้าง ทั้งนี้ต้องพิจารณาความเหมาะสมของงาน
+- กรณีมีกฎหมายรองรับ จะไม่ e-bidding ก็ได้ เช่น เป็นมิตรกับสิ่งแวดล้อม (ว 831)
+### การพิจารณาผลและตรวจรับ
+- ตรวจรับตาม ว 681 ถ้าเกินเวลาต้องบันทึกขออนุมัติขยายเวลา
+- ตรวจว่า ISO เป็นฉบับปัจจุบันหรือไม่
+- การพิจารณาผลและเรียกทำสัญญาต้องไม่เกินระยะเวลายืนราคา หากติดกำหนดต้องมีหนังสือขอขยายไปยังผู้ยื่นข้อเสนอทุกราย ทำทุกกระบวนการก่อนหมดระยะเวลายืนราคา
+- การตัดสิทธิ์ผู้เสนอราคา ต้องมีข้อเท็จจริงรองรับ และอธิบายว่าไม่เป็นไปตามเงื่อนไขข้อใด อย่างไร พร้อมเหตุผล
+</script>
+<script type="text/markdown" id="s2">
+# วันที่ 2: 22 ธันวาคม 2569
+**หัวข้อหลัก:** ทดลองใช้งานระบบจัดการทะเบียนคุมทรัพย์สินของ สพฐ. (ไม่ใช่การบรรยายเนื้อหาวิชาการ)
+## ภาคบ่าย
+### อบรมโปรแกรมทะเบียนคุมทรัพย์สิน (พัฒนาโดย สพฐ.)
+- ใช้งานที่ https://ams.obec.go.th/login ล็อกอินด้วยรหัสหน่วยเบิกจ่าย และรหัสผ่านเฉพาะที่ สพฐ. แจ้งผู้เข้าอบรม
+- จัดการทะเบียนได้ทั้งหมด: สร้างทะเบียน ออกเลขครุภัณฑ์อัตโนมัติ จัดหมวดหมู่ นำเข้าจาก GFMIS ซ่อม ยืม โอน จำหน่าย ควบคุมราคาและค่าเสื่อม ออกรายงานทะเบียน
+- โปรแกรมยังไม่สมบูรณ์ จึงยังใช้จริงไม่ได้ในระยะต้น สพฐ. เก็บข้อสังเกตกลับไปพัฒนาต่อ
+### ประเด็นคำถาม: โรงเรียนทำจ้างไปแล้ว ต้องปรับเป็นงานก่อสร้าง
+- **ถาม:** ควรยกเลิกสัญญาหรือแก้ไขสัญญา
+- **ตอบ:** ถ้ายกเลิกแล้วทำต่อไม่ได้ ต้องขออนุมัติใหม่ และพิจารณาว่าเข้าหลักเกณฑ์ข้อ 97 หรือไม่ จะแก้ไขสัญญาก็ได้ และต้องดูว่ายกเลิกแล้วตรวจรับงวดที่ทำไปแล้วได้หรือไม่
+</script>
+<script type="text/markdown" id="s3">
+# วันที่ 3: 23 ธันวาคม 2569
+**หัวข้อหลัก:** ประเด็นหารือด้านการบริหารสัญญา ทรัพย์สิน และการจ้างเหมา
+## ภาคเช้า
+### การเช่ารถ
+- อ.วันชัยอยากตั้งคณะกรรมการส่วนกลาง ให้เขตส่งเอกสารตรวจรับมา แล้วตรวจรับในระบบที่ส่วนกลางแทน
+- สพฐ. ห่วงหน้าที่บริหารสัญญาอื่นนอกเหนือจากการตรวจรับ
+- โดยสภาพการเช่า ให้ สพท. ใช้รถเช่าเป็นหลักก่อนเพื่อความคุ้มค่า
+### โซลาร์เซลล์: แนวทางและการลงนาม
+- หากติดตั้งได้ เงินอุดหนุนรายหัวจะเหลือเพิ่มขึ้น
+- สพฐ. ตั้งคณะกรรมการจัดทำแนวทางแล้ว สำนักงานปลัดกระทรวงศึกษาธิการติดตั้งให้ ศธจ. ที่มีอาคารของตัวเองประมาณ 40 แห่ง ทำ TOR เสร็จแล้ว และนำมาใช้ต่อกับ สพฐ.
+- ขอให้ ผอ.เขต มั่นใจ และอยากให้เขตเซ็นสัญญาแทนโรงเรียนทั้งหมด
+- สพฐ. เขียน TOR แบบกระทรวงไม่ได้ เพราะได้มาฟรี ไม่ถือเป็นการจัดซื้อจัดจ้าง
+- เลือกผู้ติดตั้งด้วยวิธีคัดเลือกผู้มีคุณสมบัติ เชิญการไฟฟ้าและเอกชนที่น่าเชื่อถือ
+- ความเห็น อ.วันชัย: ส่วนกลางไม่ควรเป็นผู้เซ็น เพราะควบคุมไม่ได้
+- กระทรวงส่งร่างสัญญาให้อัยการสูงสุดตรวจแล้ว และนำมาใช้แล้ว
+- มอบให้เขตเซ็นเป็นการเฉพาะเรื่อง โดยแจ้งผลคณะกรรมการคัดเลือกให้ ผอ.เขต พร้อมมอบอำนาจ ไม่จำเป็นต้องทำเป็นคำสั่ง ทำเป็นหนังสือแจ้งได้ (ใช้กับการตั้งคณะกรรมการเช่ารถ และการเซ็นสัญญาโซลาร์เซลล์)
+- เมื่อติดตั้งเสร็จจึงส่งมอบและตรวจรับ
+- **ถาม:** โครงการเข้ากลุ่มงานใด **ตอบ:** สำนักนโยบายและแผนแจ้งเขต จึงเข้ากลุ่มแผน แต่ก็เข้าการเงินอยู่ดี
+- สพฐ. จะมีหนังสือแจ้งเขตภายในเดือนธันวาคม 2569
+### โซลาร์เซลล์: ที่ราชพัสดุ ค่าใช้จ่าย และความเสี่ยง
+- เอกชน/การไฟฟ้าส่วนภูมิภาค (กฟภ.) ลงทุนและขายไฟให้ ถือเป็นค่าสาธารณูปโภค กรรมสิทธิ์ทรัพย์สินในงานเป็นของผู้ลงทุน
+- ผลิตไฟใช้เองในหน่วยงานบนที่ราชพัสดุเพื่อประโยชน์ราชการ ถือเป็นการปฏิบัติหน้าที่ตาม ว 80 กรมธนารักษ์ ไม่ต้องขออนุญาตเช่า ไม่ต้องจ่ายค่าธรรมเนียมหรือค่าเช่า
+- ใช้ไฟภายในโรงเรียนเท่านั้น ไฟเหลือจำหน่ายคืนหารายได้ไม่ได้
+- ผู้บรรยายเห็นว่าความเสี่ยงต่อรัฐเป็น 0: ผู้ติดตั้งต้องมาพร้อมวิศวกรสำรวจหน้างาน มีประกันอุบัติเหตุ/วินาศภัย และคู่สัญญาบำรุงรักษาตลอดอายุสัญญา
+- โรงเรียนมีบิลค่าไฟปกติและบิลค่าจัดการพลังงาน เบิกจากค่าสาธารณูปโภคตาม ว 119 ตาราง 2 ข้อ 12 เมื่อได้รับบิล
+- หลังติดตั้ง: แจ้งกรมธนารักษ์เรื่องการใช้ประโยชน์ที่ราชพัสดุ และรายงานการลดก๊าซเรือนกระจกทุกปี
+- สรุป: ทำ MOU หรือสัญญา ไม่มีการลงทุน (รายจ่าย 0 บาท) เบิกงบค่าสาธารณูปโภค ห้ามขายไฟคืน ผู้ให้บริการรับผิดชอบซ่อมและประกันภัย
+- รายจ่ายติดตั้งระบบไฟฟ้าและประปาครั้งแรก ใช้งบค่าที่ดินและสิ่งก่อสร้าง
+### จ้างเหมาบริการ: การเบิกค่าเดินทาง
+- การออกใบแทนใบเสร็จและรายงานเดินทางไปราชการของลูกจ้างเหมาไม่ถูกต้อง
+- เดิมอนุโลมแบบ "เสมือน" (เทียบเคียง) ไม่ใช่ใช้ระเบียบโดยตรง เป็นการยืมคำเรื่องเบี้ยเลี้ยง ที่พัก พาหนะ
+- ส่วนกลางยืนยันใช้แบบฟอร์มเดิมเบิกใบแทนใบเสร็จค่าแท็กซี่ แต่ อ.วันชัยไม่เห็นด้วย เพราะเงื่อนไขให้เบิกพร้อมงวดงาน
+- ตัวอย่าง: คนขับรถ สพฐ. 12,000 บาทต่อเดือน เงินเดือนอยู่ที่คลังทั้งก้อน แต่เงินไปราชการอยู่ที่สำนัก การเบิกจึงไม่เป็นดังคาด
+- อ.วันชัยอยากให้ตั้งสมทบเบิกไปกับงวดค่าจ้างรายเดือน
+### จ้างเหมาบริการ: งานนอกเวลาและนอก TOR
+- ผู้รับจ้างควรอยู่ในวันเวลาราชการ หากสั่งให้ทำนอกเหนือ TOR ควรให้ค่าตอบแทนหรือไม่ (ประเด็นหารือ)
+- ความเห็น อ.วันชัย: การจัดเบี้ยเลี้ยง/ที่พักให้เขียนเน้นคำว่า "เสมือน" ไม่ให้เข้าใจว่าเป็นระเบียบเดินทางไปราชการหรือฝึกอบรม
+- ความเห็น อ.วันชัย: หลักเบื้องต้น ขับในพื้นที่หรือจังหวัดติดกัน ไม่ให้เงิน
+- กำหนดค่าจ้างเพิ่มเมื่อทำนอกเหนือสัญญา เช่น วันละ 1,140 บาท
+- ไม่กำหนดค่าปรับ แต่กำหนดบทหักค่าจ้างและจ่ายค่าจ้างเพิ่มแทน
+- ผู้เสนอราคาแจ้งเองว่าจะทำงานในวันเวลาราชการ ถือว่าเสนอราคาตามเวลาและสถานที่ประจำ งานนอก TOR ต้องได้ค่าจ้างเพิ่ม
+### ซ่อมแซมอาคาร "อื่น" ที่ชำรุด
+- เมื่อจัดสรรแล้ว นำไปซ่อมอาคารใดก็ได้ สพฐ. ไม่ได้ระบุชื่ออาคาร
+### ถาม-ตอบ: สพป.พิษณุโลก 2
+- **ถาม:** กรณีบุกรุก หน่วยงานใดมีหน้าที่ดำเนินการ **ตอบ:** ผู้ใช้ที่ราชพัสดุมีหน้าที่และอำนาจ รวมถึงตรวจตราไม่ให้บุกรุก วิทยากรเห็นว่าหากเป็นตนจะส่งคืนแม้รู้ว่ามีผู้บุกรุก เพื่อส่งภาระไปที่ราชพัสดุ
+- **ถาม:** ยุบเลิกหรือไม่ได้ใช้ประโยชน์ ส่งคืนสิ่งปลูกสร้างตามสภาพโดยไม่รื้อถอนได้หรือไม่ **ตอบ:** ส่งคืนธนารักษ์ได้เลย ผู้จะใช้ต่อไปขอใช้เอง (แต่ธนารักษ์ไม่รับคืนเป็นอีกเรื่อง)
+### ข้อสังเกตเรื่องจ้างเหมา
+- จ้างเหมาเป็นเจ้าหน้าที่ไม่ได้
+- ออกประกาศให้จ้างเหมาก็ไม่มีสิทธิ์เบิก จึงไม่ต้องคิดเรื่องออกประกาศ
+- การมีคำสั่งให้ปฏิบัติงานนอกเงื่อนไขจ้างเหมา เหมือนเอาบุคคลภายนอกมาเป็นกรรมการ
+### จัดซื้อคอมพิวเตอร์ (ระบบ ICT และเขต): ค่าปรับเมื่อซ่อมช้า
+- กำหนดระยะเวลาเข้าซ่อม (เช่น 15 วัน) และค่าปรับร้อยละ 0.1 กรณีเข้าซ่อมช้า พร้อมสงวนสิทธิ์ซ่อมเองและเรียกค่าชดใช้
+- ตัวอย่าง: ปรับวันละร้อยละ 0.1 ถึง 15 วัน หากไม่ซ่อม หน่วยงานซ่อมเองและคู่สัญญาเพิกเฉย จึงเข้าข่ายไม่ปฏิบัติตามสัญญาและแจ้งผู้ทิ้งงาน
+
+> ไม่มีภาคบ่าย เพราะอบรมเสร็จสิ้นในภาคเช้า
+</script>
+<script>
+const $=s=>document.querySelector(s), main=$('#main'), toc=$('#toc'), status=$('#status');
+
+const inline=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+ .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
+ .replace(/https?:\/\/[^\s<]+/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+
+function render(md,day){
+  md=md.split(/^# PROMPT/m)[0].replace(/\r/g,'').replace(/\n---\s*$/,''); // ตัดส่วนคำสั่งสำหรับ AI ออก
+  let out='',list='',n=0,open=false;
+  const end=()=>{if(list){out+=`</${list}>`;list=''}};
+  const close=()=>{if(open){out+='</div>';open=false}};
+  for(const line of md.split('\n')){
+    let m;
+    if(m=line.match(/^(#{1,3}) (.*)/)){
+      end();const l=m[1].length;
+      if(l>1||n)close();
+      if(l===3){out+='<div class="sec">';open=true}
+      out+=`<h${l} id="d${day}-${n++}">${inline(m[2])}</h${l}>`;
+    }else if(m=line.match(/^\s*(-|\d+\.) (.*)/)){
+      const t=m[1]==='-'?'ul':'ol';
+      if(list!==t){end();out+=`<${t}>`;list=t}
+      out+=`<li>${inline(m[2])}</li>`;
+    }else{
+      end();
+      if(line.startsWith('>'))out+=`<blockquote>${inline(line.slice(1).trim())}</blockquote>`;
+      else if(line.trim()==='---'){close();out+='<hr>'}
+      else if(line.trim())out+=`<p>${inline(line.trim())}</p>`;
+    }
+  }
+  end();close();return out;
+}
+
+function build(texts){
+  main.innerHTML=texts.map((t,i)=>`<article id="day${i+1}">${render(t,i+1)}</article>`).join('');
+  toc.innerHTML=texts.map((_,i)=>`<a class="d" href="#day${i+1}">วันที่ ${i+1}</a>`+
+    [...document.querySelectorAll(`#day${i+1} h2, #day${i+1} h3`)].map(h=>`<a href="#${h.id}">${h.innerHTML.replace(/<\/?a[^>]*>/g,'')}</a>`).join('')).join('');
+  main.querySelectorAll('article').forEach(a=>a.dataset.html=a.innerHTML);
+  status.textContent='';
+  if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
+function search(q){
+  q=q.trim().toLowerCase();let hits=0;
+  main.querySelectorAll('article').forEach(a=>{
+    a.innerHTML=a.dataset.html;a.hidden=false;
+    if(!q)return;
+    const walker=document.createTreeWalker(a,NodeFilter.SHOW_TEXT),nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(node=>{
+      let i;
+      while((i=node.data.toLowerCase().indexOf(q))>-1){
+        const hit=node.splitText(i);node=hit.splitText(q.length);
+        const mk=document.createElement('mark');hit.replaceWith(mk);mk.append(hit);hits++;
+      }
+    });
+    a.querySelectorAll('.sec').forEach(s=>s.hidden=!s.querySelector('mark'));
+    a.hidden=!a.querySelector('mark');
+  });
+  status.textContent=q?(hits?`พบ ${hits} ตำแหน่ง`:'ไม่พบคำที่ค้นหา ลองใช้คำที่สั้นลง'):'';
+}
+$('#q').addEventListener('input',e=>search(e.target.value));
+
+document.querySelectorAll('[data-pdf]').forEach(b=>b.onclick=async()=>{
+  if(!main.children.length)return alert('เนื้อหายังโหลดไม่สำเร็จ');
+  $('#q').value='';search('');
+  const d=b.dataset.pdf;document.body.dataset.print=d;
+  document.title=d==='all'?'OBEC-TRAINING-NOTES-ALL':'OBEC-TRAINING-DAY-'+d;
+  await document.fonts.ready;window.print();
+});
+addEventListener('afterprint',()=>{delete document.body.dataset.print;document.title='OBEC TRAINING NOTES'});
+
+build([1,2,3].map(i=>$('#s'+i).textContent.trim()));
+</script>
+</body>
+</html>
