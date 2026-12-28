@@ -72,13 +72,21 @@ h2::after{content:"";flex:1;height:4px;background:var(--c);border-radius:2px}
 .sec li+li{border-top:1px solid #eceef3;padding-top:6px}
 .sec li::marker{color:var(--c)}
 @media print{body{background:#fff}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sec{overflow:visible}article{margin:0}}
+.tor{margin-top:32px;background:#fff;color:#14171f;border-radius:16px;padding:20px 22px 22px}
+.tor h2{margin:0 0 14px;color:#14171f;font-size:1.35rem}.tor h2::after{display:none}
+.tor>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tor a{display:flex;align-items:center;gap:12px;padding:14px;border-radius:12px;background:#eef1fb;color:#14171f;text-decoration:none;transition:background .15s}
+.tor a:hover{background:#2440e6;color:#fff}
+.tor b{background:#2b579a;color:#fff;font-size:.7rem;border-radius:6px;padding:12px 6px}
+.tor span{flex:1;line-height:1.4}.tor strong{display:block}.tor small{opacity:.7}
+.tor i{font-style:normal;font-size:1.5rem;font-weight:700}
 @page{size:A4;margin:16mm}
 @media print{header,.hero,aside,#status{display:none!important}body{border:0;background:#fff;font-size:11.5pt}.layout{display:block}.w{padding:0}article{border:0;padding:0;margin:0;break-after:page}article:last-child{break-after:auto}h2,h3{break-after:avoid}li{break-inside:avoid}body[data-print="1"] article:not(#day1),body[data-print="2"] article:not(#day2),body[data-print="3"] article:not(#day3){display:none}}
 </style>
 </head>
 <body>
 <header><div class="w"><b>OBEC Conference NOTES</b>
-<nav><a href="#day1">วันที่ 1</a><a href="#day2">วันที่ 2</a><a href="#day3">วันที่ 3</a><a href="#downloads">ดาวน์โหลด PDF</a></nav>
+<nav><a href="#day1">วันที่ 1</a><a href="#day2">วันที่ 2</a><a href="#day3">วันที่ 3</a><a href="#downloads">ดาวน์โหลด PDF</a><a href="#tor">ตัวอย่าง TOR</a></nav>
 <input id="q" type="search" placeholder="ค้นหาคำหรือวลี" aria-label="ค้นหา"></div></header>
 
 <section class="hero"><div class="w">
@@ -90,7 +98,16 @@ h2::after{content:"";flex:1;height:4px;background:var(--c);border-radius:2px}
 <a href="#day1"><strong>31 มี.ค. 70</strong>งบใหม่ก่อหนี้ผูกพันภายในไตรมาส 2</a>
 <a href="#day1"><strong>5,725 ล้านบาท</strong>เงินกันเหลื่อมปี ยังไม่เบิก 4,368 ล้านบาท</a>
 <a href="#day3"><strong>Solar Cell</strong>ห้ามขายไฟฟ้าส่วนเกินคืน</a>
-</div></div></section>
+</div>
+<div class="tor" id="tor">
+<h2>ตัวอย่าง TOR งานระบบคอมฯ</h2>
+<div>
+<a href="assets/khet.docx" download><b aria-hidden="true">DOCX</b><span><strong>TOR สำหรับเขต</strong><small>khet.docx</small></span><i aria-hidden="true">↓</i></a>
+<a href="assets/school.docx" download><b aria-hidden="true">DOCX</b><span><strong>TOR สำหรับโรงเรียน</strong><small>school.docx</small></span><i aria-hidden="true">↓</i></a>
+<a href="assets/os70.docx" download><b aria-hidden="true">DOCX</b><span><strong>TOR os70</strong><small>os70.docx</small></span><i aria-hidden="true">↓</i></a>
+</div>
+</div>
+</div></section>
 
 <div class="w">
 <p class="note">เอกสารนี้สรุปจากบันทึกของผู้เข้าร่วมอบรม ไม่ใช่เอกสารทางการ โปรดตรวจสอบหนังสือ กฎหมาย และระเบียบต้นฉบับก่อนนำไปปฏิบัติ</p>
